@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MageTD playtest</title>
+<meta name="claude:search" content="The playtest page of MageTD, a co-op game that mixes tower defense with a top-down arena shooter. Testers read what the game is, unlock the Windows and Android downloads with a password, see how to install them and learn what feedback is wanted. Dark wood and gold, with a parchment notice for the feedback.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A co-op game for up to eight: guard the relic and build your maze in the middle of the fight.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1a1411">
+<meta property="og:title" content="MageTD playtest">
+<meta property="og:description" content="A co-op game for up to eight: guard the relic and build your maze in the middle of the fight.">
+<meta property="og:image" content="https://magetd.waters.rodeo/img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header>
+  <picture><source media="(max-width: 700px)" srcset="img/hero-phone.jpg"><img src="img/hero.jpg" alt="The relic, a glass lily on a stone circle, behind walls of sharpened logs with towers firing at goblins outside" width="1920" height="1080"></picture>
+  <div class="title">
+    <h1>MageTD</h1>
+    <p>Guard the relic. Build while you fight.</p>
+    <a class="btn green" href="#get">Get the game</a>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <h2>What you do</h2>
+  <p class="lead">A co-op game for one to eight players, somewhere between tower defense and an arena shooter. A run is 15 waves and takes about half an hour, plus the time you spend in the shop.</p>
+  <ul class="gist">
+    <li><img src="img/wood.webp" alt=""><h3>Gather</h3>Chop trees, break boulders and pick up what enemies drop. Haul it back to the relic for the whole team.</li>
+    <li><img src="img/barricade.webp" alt=""><h3>Build</h3>Put up walls and towers in the middle of the wave. Leave a way in and make it a long one.</li>
+    <li><img src="img/boss.webp" alt=""><h3>Fight</h3>Your hero attacks by itself while you move. Every wave ends with a boss.</li>
+    <li><img src="img/xp.webp" alt=""><h3>Grow</h3>Between waves, buy cards and pick skills. Build, cast, swing or hold the line.</li>
+  </ul>
+  <div class="heroes">
+    <img src="img/hero-brunna.webp" alt="Brunna"><img src="img/hero-sylvar.webp" alt="Sylvar"><img src="img/hero-osric.webp" alt="Osric"><img src="img/hero-coat.webp" alt="Mr. Coat"><img src="img/hero-rosalind.webp" alt="Rosalind"><img src="img/hero-tobin.webp" alt="Tobin"><img src="img/hero-nettle.webp" alt="Granny Nettle"><img src="img/hero-pip.webp" alt="Pip">
+  </div>
+  <p class="small">Eight heroes to pick from. They differ in looks, voice, temper and what they start with. Computer players fill the empty spots.</p>
+</section>
+
+<section class="band watch" id="how">
+  <h2>How to play</h2>
+  <p class="lead">A one-minute look at the goal, your first wave and how to play with friends. It's shown on Android; on Windows you move with the keyboard instead of your thumb.</p>
+  <video controls playsinline preload="none" poster="img/how-to-play.jpg" width="1280" height="576">
+    <source src="video/how-to-play.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section class="band get" id="get">
+  <div class="panel">
+    <img class="lock" src="img/lock.webp" alt="">
+    <h2>Get the game</h2>
+    <p id="version">For invited playtesters.</p>
+    <form id="unlock">
+      <label for="password">Playtest password</label>
+      <div class="row"><input id="password" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required><button class="btn gold" id="open">Unlock</button></div>
+      <label class="show"><input type="checkbox" id="show"> Show what I type</label>
+    </form>
+    <div id="files" hidden></div>
+    <p id="say" role="status"></p>
+    <p class="small"><a href="#how">How to play</a> · <a href="#new">See what's new</a></p>
+    <p class="small" id="inapp" hidden>This page is open inside another app, where downloads often fail. Open it in Chrome instead.</p>
+  </div>
+  <div class="steps">
+    <article>
+      <h3>On Windows</h3>
+      <ol>
+        <li>Download the Windows version. It arrives as a zip file.</li>
+        <li>Right-click it, choose <b>Extract All</b>, and keep the two files inside together.</li>
+        <li>Open <b>MageTD.exe</b>.</li>
+        <li>If Windows says it protected your PC, choose <b>More info</b>, then <b>Run anyway</b>. It says that about games it doesn't know yet.</li>
+      </ol>
+      <p class="small">To update, extract the new zip over the old files.</p>
+    </article>
+    <article>
+      <h3>On Android</h3>
+      <ol>
+        <li>Open this page in Chrome on the phone and download the Android version.</li>
+        <li>Open the downloaded file, <b>MageTD.apk</b>.</li>
+        <li>If the phone asks, allow Chrome to install unknown apps, then go back and choose <b>Install</b>.</li>
+      </ol>
+      <p class="small">To update, install the new one over the old one.</p>
+    </article>
+    <article>
+      <h3>Play together</h3>
+      <ol>
+        <li>One of you chooses <b>Host for friends</b> and shares the code.</li>
+        <li>Everyone else types the code and chooses <b>Join</b>.</li>
+      </ol>
+      <p class="small">Windows and Android play together, but everyone needs exactly the same version. The number is on the title screen.</p>
+    </article>
+  </div>
+</section>
+
+<section class="band news" id="new">
+  <h2>What's new</h2>
+  <details open><summary><b>0.1.214</b> <span>January 1, 2027</span></summary><ul><li><b>Nothing new in play.</b> This is a fresh build of 0.1.212. The game itself hasn&#x27;t changed, and everything listed under 0.1.212 is in it.</li><li><b>Everyone needs this version.</b> It can&#x27;t play together with older ones, 0.1.212 included, so update together with your friends.</li></ul></details>
+  <details><summary><b>0.1.212</b> <span>December 31, 2026</span></summary><ul><li><b>A center that grows.</b> The area around the lily where nobody can build is bigger, and it gets wider with every player, from 8 by 8 squares alone to 16 by 14 with eight.</li><li><b>Camps you can walk over.</b> Every hero now has a camp around the lily, with a bed and eight small things of their own. Nobody bumps into them, and the camps move over when a friend joins.</li><li><b>A little help for big teams.</b> With more than four players, enemies and bosses have a bit less health, because a wide center is harder to guard.</li><li><b>A new Dragon.</b> It has a new body and new moves, and it bites, claws, sweeps its tail and beats its wings. Watch where you stand.</li><li><b>A new Brunna.</b> She has a new look and moves of her own.</li><li><b>Blows that fit the swing.</b> Every hero&#x27;s hit now lands when the weapon gets there. A hammer takes a moment longer than a dagger.</li><li><b>New goblins.</b> They look and move differently, and their chop lands when the blade comes down, so you can step out of the way.</li><li><b>Banish a card.</b> With the Four-Leaf Clover at its highest level in the lily&#x27;s garden, you can pay 10 XP in the shop so that a card won&#x27;t come up again in that run.</li><li><b>What your talisman does.</b> Click or tap your talisman during a wave to see its name, rarity and effect.</li><li><b>Everyone needs this version.</b> It can&#x27;t play together with older ones.</li></ul></details>
+  <details><summary><b>0.1.173</b> <span>December 29, 2026</span></summary><ul><li><b>The lily&#x27;s garden.</b> Every wave, boss and healthy lily now earns petals. Spend them on 16 upgrades that stay with you from run to run. You can take every petal back and choose again.</li><li><b>Looks to earn.</b> Beat bosses, win runs and help friends to earn 14 things to wear. Fall in battle and you may get one of 16 scars.</li><li><b>Profiles.</b> Petals, looks and open levels are saved in a profile, and your settings move into it by themselves. Friends you play with keep a copy and can give it back if you lose yours. If you play alone, write down the code on the Profiles page.</li><li><b>The Invincible Sheep.</b> A new epic card. It finds wood on the ground and brings it to the relic, and nothing can hurt it. There is a faster golden one too.</li><li><b>Seasons.</b> Each level looks like its name, with blossom in spring, falling leaves in fall and snow in The Withering.</li><li><b>Everyone needs this version.</b> It can&#x27;t play together with older ones.</li></ul></details>
+  <details><summary><b>0.1.162</b> <span>December 29, 2026</span></summary><ul><li><b>More to hold.</b> Fast daggers, spears that stab through a line, hammers that stun, wands that burn, slow or heal, and a spiked shield that hurts whoever hits it.</li><li><b>War drums.</b> They take both hands and give up fighting, but every tower and teammate near you attacks faster.</li><li><b>Talismans.</b> Six of them, worn in a slot of their own. One freezes enemies, one mends towers, and one gets you back up once a wave.</li><li><b>A start of their own for each hero.</b> Rosalind, Sylvar and Osric begin with a basic item. The others begin with a small bonus.</li><li><b>Damage a second on cards.</b> Everything that attacks shows it, with an arrow that compares it to what you would give up.</li><li><b>Fewer repeats.</b> The heroes&#x27; jokes, hellos and goodbyes play at most once a game.</li><li><b>Easier updates.</b> From this version on, whoever has an older version than the host gets a button that opens this page.</li></ul></details>
+  <details><summary><b>0.1.157</b> <span>December 29, 2026</span></summary><ul><li><b>Come and go.</b> Friends can join in the middle of a run, and leave without ending it for the others.</li><li><b>A map that grows.</b> It gets bigger as more players join.</li><li><b>Starting places.</b> Each hero has a place of their own near the relic, and starts every wave there.</li></ul></details>
+</section>
+
+<section class="band notice" id="feedback">
+  <h2>What I'm looking for</h2>
+  <p class="lead">The game changes nearly every day, and your answers decide what changes next. Blunt is good.</p>
+  <ul>
+    <li><img src="img/hard.webp" alt=""><h3>How hard was that wave?</h3>Rate it from 1 to 10. Does it feel like the level you picked, or like another one?</li>
+    <li><img src="img/fun.webp" alt=""><h3>Was the run fun?</h3>And where did it stop being fun?</li>
+    <li><img src="img/too_long.webp" alt=""><h3>Was it too long?</h3>Too short, about right or too long.</li>
+    <li><img src="img/keen.webp" alt=""><h3>What would make it better?</h3>Any idea counts, half-baked ones too.</li>
+    <li><img src="img/bug.webp" alt=""><h3>What broke?</h3>Press <b>B</b>, or the Bug button on a phone, the moment something goes wrong. The game asks about it after the wave.</li>
+  </ul>
+  <div class="how">
+    <img src="img/send.webp" alt="">
+    <p><b>You answer inside the game,</b> in the shop after each wave and on the last screen. Answering is optional, and there is nothing to send. During a run the game also sends, by itself, the name you typed, how the run went, a replay of it, what kind of device you play on and how smoothly it ran.</p>
+  </div>
+</section>
+</main>
+
+<footer class="band"><p>MageTD is unfinished. Please don't pass on the password or the files.</p></footer>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+ "version": "0.1.214",
+ "date": "January 1, 2027",
+ "rounds": 2000000,
+ "salt": "0tQLvLVziMwXfyL17Db3Ug==",
+ "key_iv": "bRfwGeHxBdspLzAd",
+ "key": "xtF4nbQvb7MxwWQ9xf9soQ0mwFtfGfDG77dn4Inmx/SeTv4OQ5q8/IhOLgC3Ds5J",
+ "files": [
+  {
+   "id": "windows",
+   "number": 0,
+   "name": "MageTD-Windows.zip",
+   "title": "Download for Windows",
+   "type": "application/zip",
+   "look": "blue",
+   "where": "On Windows",
+   "size": 104121070,
+   "parts": 25
+  },
+  {
+   "id": "android",
+   "number": 1,
+   "name": "MageTD.apk",
+   "title": "Download for Android",
+   "type": "application/vnd.android.package-archive",
+   "look": "green",
+   "where": "On Android",
+   "size": 116996620,
+   "parts": 28
+  }
+ ]
+}
